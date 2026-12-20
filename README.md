@@ -13,3 +13,4 @@ Design: `16.game/PLUS-PHONE-APP-STORE-AND-APPROVED-REPO-DESIGN-2026-11-16.md` in
 
 ## Status
 Published set: `stock-x`, `true-swords-clash` and its separate data dependency `bible-verses` (the Bible text; installed by the store into `deps/bible-verses/`, never inside the app package).
+Data dependency `makehuman-targets` (2026-12-20): the MakeHuman base mesh and 1258 morph targets in LyfeDesk split format, for the MakeHuman C port; terms and attribution in `makehuman-targets/README.txt` and `ATTRIBUTION.txt`. Clothes are NOT included.

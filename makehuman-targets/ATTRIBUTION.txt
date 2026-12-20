@@ -1,0 +1,4 @@
+Attribution for makehuman-targets
+- MakeHuman: base mesh and targets, by the MakeHuman community and contributors. http://www.makehumancommunity.org/  contributors: http://www.makehuman.org/halloffame.php
+- makehuman-data 0.0.2 (npm package of MakeHuman's data as JSON), by wassname.
+- Conversion to the split pdl format: LyfeDesk (tearitco).
